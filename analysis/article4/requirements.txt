@@ -1,0 +1,8 @@
+numpy>=2.0
+pandas==2.3.3
+lightgbm==4.7.0
+scipy>=1.11
+statsmodels>=0.14
+scikit-learn>=1.4
+pyarrow>=14
+matplotlib>=3.8

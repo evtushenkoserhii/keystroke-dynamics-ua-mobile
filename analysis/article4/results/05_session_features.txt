@@ -1,0 +1,43 @@
+Сесій: 252; ознак: 36
+  група Р: 16 ознак; частка пропусків 0.000
+  група У: 6 ознак; частка пропусків 0.000
+  група Г: 8 ознак; частка пропусків 0.000
+  група В: 6 ознак; частка пропусків 0.088
+
+ICC(1) за записами (3 сесії на запис, різні умови):
+  R_dd_med                 0.49
+  R_dd_iqr                 0.36
+  R_ud_med                 0.47
+  R_ud_iqr                 0.44
+  R_uu_med                 0.48
+  R_uu_iqr                 0.31
+  R_du_med                 0.51
+  R_du_iqr                 0.33
+  R_dd_same_side           0.53
+  R_dd_alt_side            0.45
+  R_dd_near                0.55
+  R_dd_mid                 0.53
+  R_dd_far                 0.44
+  R_overlap_share          0.29
+  R_dd_letter_space        0.56
+  R_dd_space_letter        0.56
+  H_letter_med             0.64
+  H_letter_iqr             0.39
+  H_row0_med               0.53
+  H_row1_med               0.63
+  H_row2_med               0.59
+  H_space_med              0.56
+  G_offx_med               0.35
+  G_offx_iqr               0.35
+  G_offy_med               0.63
+  G_offy_iqr               0.36
+  G_offy_row0_med          0.64
+  G_offy_row2_med          0.59
+  G_space_offx_med         0.60
+  G_space_offy_med         0.53
+  K_bs_share               0.21
+  K_bs_runs_per_100        0.38
+  K_bs_run_len             0.10
+  K_pause_before_bs        0.10
+  K_dd_inside_run         -0.03
+  K_return_latency         0.30

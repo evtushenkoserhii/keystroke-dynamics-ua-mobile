@@ -1,0 +1,52 @@
+M2: 76 ознак (36 M1 + 25 диграфів DD + 15 літер утримання); M2 + Т: + 6 ознак дотику. Ознаки дотику повідомляє апарат у 87 з 243 сесій. Сітка параметрів: 8 варіантів, підбір усередині навчальних згорток. B = 2000
+
+
+=== M2 (76 ознак) ===
+  модель без згорток {0,1}: {'n_estimators': 600, 'learning_rate': 0.1, 'num_leaves': 7, 'colsample_bytree': 0.5, 'subsample': 0.8, 'subsample_freq': 1, 'min_child_samples': 20} (внутрішній EER 16.7 %)
+  модель без згорток {0,2}: {'n_estimators': 600, 'learning_rate': 0.03, 'num_leaves': 31, 'colsample_bytree': 0.5, 'subsample': 0.8, 'subsample_freq': 1, 'min_child_samples': 20} (внутрішній EER 15.5 %)
+  модель без згорток {0,3}: {'n_estimators': 300, 'learning_rate': 0.1, 'num_leaves': 31, 'colsample_bytree': 0.5, 'subsample': 0.8, 'subsample_freq': 1, 'min_child_samples': 20} (внутрішній EER 17.3 %)
+  модель без згорток {0,4}: {'n_estimators': 300, 'learning_rate': 0.1, 'num_leaves': 7, 'colsample_bytree': 0.5, 'subsample': 0.8, 'subsample_freq': 1, 'min_child_samples': 20} (внутрішній EER 17.2 %)
+  модель без згорток {1,2}: {'n_estimators': 300, 'learning_rate': 0.03, 'num_leaves': 7, 'colsample_bytree': 0.5, 'subsample': 0.8, 'subsample_freq': 1, 'min_child_samples': 20} (внутрішній EER 16.2 %)
+  модель без згорток {1,3}: {'n_estimators': 600, 'learning_rate': 0.03, 'num_leaves': 31, 'colsample_bytree': 0.5, 'subsample': 0.8, 'subsample_freq': 1, 'min_child_samples': 20} (внутрішній EER 18.9 %)
+  модель без згорток {1,4}: {'n_estimators': 300, 'learning_rate': 0.03, 'num_leaves': 31, 'colsample_bytree': 0.5, 'subsample': 0.8, 'subsample_freq': 1, 'min_child_samples': 20} (внутрішній EER 18.4 %)
+  модель без згорток {2,3}: {'n_estimators': 300, 'learning_rate': 0.1, 'num_leaves': 7, 'colsample_bytree': 0.5, 'subsample': 0.8, 'subsample_freq': 1, 'min_child_samples': 20} (внутрішній EER 16.6 %)
+  модель без згорток {2,4}: {'n_estimators': 300, 'learning_rate': 0.03, 'num_leaves': 31, 'colsample_bytree': 0.5, 'subsample': 0.8, 'subsample_freq': 1, 'min_child_samples': 20} (внутрішній EER 19.0 %)
+  модель без згорток {3,4}: {'n_estimators': 300, 'learning_rate': 0.1, 'num_leaves': 7, 'colsample_bytree': 0.5, 'subsample': 0.8, 'subsample_freq': 1, 'min_child_samples': 20} (внутрішній EER 21.2 %)
+                                                 comparison  eer_pct  ci_lo  ci_hi
+                   свої, той самий апарат vs усі самозванці     18.5   14.5   22.2
+свої, той самий апарат vs самозванці на тому самому апараті     18.9   11.2   24.8
+                                  ...лише апарати студентів     11.9    3.4   16.9
+     свої, той самий апарат vs самозванці на іншому апараті     18.5   14.5   22.1
+                       свої, інший апарат vs усі самозванці     24.2   11.9   33.7
+                                 консервативний набір (own)     17.4   12.3   22.0
+                                              перевірка в A     12.3    8.4   16.0
+                                              перевірка в B     16.0   11.6   20.7
+                                              перевірка в C     24.7   19.2   32.9
+               різниця: самозванці той самий апарат - інший      0.3   -6.6    5.3
+                     різниця: свої інший апарат - той самий      5.7   -6.0   15.3
+                                             різниця: C - A     12.4    7.1   20.5
+
+=== M2 + Т (82 ознак) ===
+  модель без згорток {0,1}: {'n_estimators': 300, 'learning_rate': 0.1, 'num_leaves': 31, 'colsample_bytree': 0.5, 'subsample': 0.8, 'subsample_freq': 1, 'min_child_samples': 20} (внутрішній EER 14.5 %)
+  модель без згорток {0,2}: {'n_estimators': 300, 'learning_rate': 0.03, 'num_leaves': 31, 'colsample_bytree': 0.5, 'subsample': 0.8, 'subsample_freq': 1, 'min_child_samples': 20} (внутрішній EER 12.7 %)
+  модель без згорток {0,3}: {'n_estimators': 300, 'learning_rate': 0.1, 'num_leaves': 31, 'colsample_bytree': 0.5, 'subsample': 0.8, 'subsample_freq': 1, 'min_child_samples': 20} (внутрішній EER 16.1 %)
+  модель без згорток {0,4}: {'n_estimators': 300, 'learning_rate': 0.1, 'num_leaves': 7, 'colsample_bytree': 0.5, 'subsample': 0.8, 'subsample_freq': 1, 'min_child_samples': 20} (внутрішній EER 15.5 %)
+  модель без згорток {1,2}: {'n_estimators': 300, 'learning_rate': 0.03, 'num_leaves': 7, 'colsample_bytree': 0.5, 'subsample': 0.8, 'subsample_freq': 1, 'min_child_samples': 20} (внутрішній EER 16.3 %)
+  модель без згорток {1,3}: {'n_estimators': 600, 'learning_rate': 0.1, 'num_leaves': 7, 'colsample_bytree': 0.5, 'subsample': 0.8, 'subsample_freq': 1, 'min_child_samples': 20} (внутрішній EER 17.3 %)
+  модель без згорток {1,4}: {'n_estimators': 300, 'learning_rate': 0.03, 'num_leaves': 7, 'colsample_bytree': 0.5, 'subsample': 0.8, 'subsample_freq': 1, 'min_child_samples': 20} (внутрішній EER 17.8 %)
+  модель без згорток {2,3}: {'n_estimators': 600, 'learning_rate': 0.1, 'num_leaves': 31, 'colsample_bytree': 0.5, 'subsample': 0.8, 'subsample_freq': 1, 'min_child_samples': 20} (внутрішній EER 15.1 %)
+  модель без згорток {2,4}: {'n_estimators': 600, 'learning_rate': 0.03, 'num_leaves': 7, 'colsample_bytree': 0.5, 'subsample': 0.8, 'subsample_freq': 1, 'min_child_samples': 20} (внутрішній EER 16.9 %)
+  модель без згорток {3,4}: {'n_estimators': 300, 'learning_rate': 0.1, 'num_leaves': 7, 'colsample_bytree': 0.5, 'subsample': 0.8, 'subsample_freq': 1, 'min_child_samples': 20} (внутрішній EER 19.4 %)
+                                                 comparison  eer_pct  ci_lo  ci_hi
+                   свої, той самий апарат vs усі самозванці     26.7   21.5   33.3
+свої, той самий апарат vs самозванці на тому самому апараті     28.4   19.5   35.6
+                                  ...лише апарати студентів     26.1    9.4   33.3
+     свої, той самий апарат vs самозванці на іншому апараті     26.7   21.5   33.2
+                       свої, інший апарат vs усі самозванці     36.4   19.3   50.0
+                                 консервативний набір (own)     24.4   18.1   30.5
+                                              перевірка в A     27.3   20.5   34.0
+                                              перевірка в B     23.5   16.6   30.2
+                                              перевірка в C     30.9   23.5   41.5
+               різниця: самозванці той самий апарат - інший      1.6   -6.0    6.3
+                     різниця: свої інший апарат - той самий      9.6   -6.7   21.7
+                                             різниця: C - A      3.6   -3.2   12.8

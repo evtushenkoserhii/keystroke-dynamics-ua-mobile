@@ -1,0 +1,6 @@
+M1: 19683 пар; SHAP відтворює оцінки 06_… точно
+  частка середнього |SHAP| за групами (усі пари): Р 0.37, У 0.17, Г 0.30, В 0.15
+  10 найважливіших ознак (навчальні пари): R_dd_space_letter, G_offy_row2_med, G_space_offy_med, G_space_offx_med, R_dd_letter_space, G_offy_row0_med, H_row1_med, H_letter_iqr, K_dd_inside_run, H_space_med
+M1 + С: 19683 пар; SHAP відтворює оцінки 06_… точно
+  частка середнього |SHAP| за групами (усі пари): Р 0.33, У 0.16, Г 0.29, В 0.13, С 0.10
+  10 найважливіших ознак (навчальні пари): R_dd_space_letter, G_space_offy_med, G_offy_row2_med, R_dd_letter_space, G_space_offx_med, S_gyro_level, H_letter_iqr, H_row1_med, G_offy_row0_med, K_dd_inside_run
